@@ -9,18 +9,18 @@ PLAYLIST_URL = "https://www.youtube.com/playlist?list=" + PLAYLIST_ID
 # (ex. "https://youtu.be/XXXXXXXXXXX?si=..."). Laisser "" tant que le lien n'est pas connu :
 # le chapitre affichera alors un bouton vers la bonne vidéo de la playlist.
 VIDEOS = [
-    "https://youtu.be/y_GBYH6yMWY",  # Chapitre 1
-    "",  # Chapitre 2
-    "",  # Chapitre 3
-    "",  # Chapitre 4
-    "",  # Chapitre 5
-    "",  # Chapitre 6
-    "",  # Chapitre 7
-    "",  # Chapitre 8
-    "",  # Chapitre 9
-    "",  # Chapitre 10
-    "",  # Chapitre 11
-    "",  # Chapitre 12
+    "https://youtu.be/YzmOzATxqF8?si=75BY400xlv1752IY",  # Chapitre 1
+    "https://youtu.be/rYd9eDTZ0Gs?si=aYCm8oaqPCKSK7rk",  # Chapitre 2
+    "https://youtu.be/Ouc1iDJZUZM?si=wP7zVggjo58xZVs0",  # Chapitre 3
+    "https://youtu.be/y9_YWPW97pc?si=JgDzoo55Q_OBxZjh",  # Chapitre 4
+    "https://youtu.be/BkkJfXQaPDY?si=olu7qLGyv4qL3WWd",  # Chapitre 5
+    "https://youtu.be/vF7zqGXJDtk?si=PxXMaXyWk0xoJYa5",  # Chapitre 6
+    "https://youtu.be/dVkZ5m9Y34g?si=WWsQzznsu4uQH9ze",  # Chapitre 7
+    "https://youtu.be/GrljNv4MQyA?si=ddeFCgmm8kWDchsg",  # Chapitre 8
+    "https://youtu.be/jqeIDZu-UZI?si=mVcSgCzDI4-P5Smm",  # Chapitre 9
+    "https://youtu.be/sEp7ofvlgK0?si=mgJH3CeaRveIlgU0",  # Chapitre 10
+    "https://youtu.be/RpmScPPt_So?si=3TntYvjK98JrVhqU",  # Chapitre 11
+    "https://youtu.be/ffUU-jISyXk?si=Wg_SfxSpFZh3EY8p",  # Chapitre 12
 ]
 PASS_PCT = 80  # seuil de validation d'un chapitre (en %)
 
